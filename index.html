@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo List - One Piece Edition</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="flex flex-col min-h-screen bg-sea">
+
+  <!-- Main Content -->
+  <main class="flex flex-1 justify-center items-center">
+    <div class="todo-box w-[550px]">
+      <h1 class="todo-title">☠️ My One Piece Todo List ☠️</h1>
+
+      <!-- Input Form -->
+      <div class="flex space-x-2 mb-4">
+        <input id="todo-input" type="text" placeholder="Add a task..." class="input-task flex-1">
+        <input id="todo-date-input" type="date" class="input-date">
+        <button onclick="validateInput()" class="btn-add">+</button>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="flex justify-between mb-4">
+        <button onclick="filterTodo()" class="btn-filter">⚓ Filter</button>
+        <button onclick="deleteAllTodo()" class="btn-delete">🏴‍☠️ Delete All</button>
+      </div>
+
+      <!-- Table -->
+      <div class="overflow-x-auto">
+        <table class="todo-table w-full">
+          <thead>
+            <tr>
+              <th>Task</th>
+              <th>Due Date</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="todo-list">
+            <tr>
+              <td colspan="4">No task found 🏴‍☠️</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Aep's One Piece Todo List ⚓</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

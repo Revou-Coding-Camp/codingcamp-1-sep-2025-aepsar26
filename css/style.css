@@ -1,0 +1,100 @@
+/* Background lautan */
+.bg-sea {
+  background: linear-gradient(to bottom, #0c4a6e, #0369a1, #0c4a6e);
+  font-family: 'Pirata One', cursive, sans-serif;
+}
+
+/* Box utama (kayak peti harta karun) */
+.todo-box {
+  background: linear-gradient(145deg, #7c3e0e, #5c2e0a);
+  border: 4px solid #facc15;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.6);
+}
+
+/* Judul */
+.todo-title {
+  font-size: 28px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #facc15;
+  text-shadow: 2px 2px 5px #000;
+}
+
+/* Input */
+.input-task,
+.input-date {
+  background: #082f49;
+  border: 2px solid #facc15;
+  color: white;
+  padding: 8px;
+  border-radius: 6px;
+  outline: none;
+}
+
+.input-task:focus,
+.input-date:focus {
+  box-shadow: 0 0 8px #facc15;
+}
+
+/* Buttons */
+.btn-add {
+  background: #0284c7;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.btn-add:hover { background: #0369a1; }
+
+.btn-filter {
+  background: #ca8a04;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+.btn-filter:hover { background: #a16207; }
+
+.btn-delete {
+  background: #dc2626;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+.btn-delete:hover { background: #991b1b; }
+
+/* Table */
+.todo-table {
+  border: 2px solid #facc15;
+  border-radius: 8px;
+  background: #082f49;
+  color: white;
+  text-align: center;
+}
+
+.todo-table thead {
+  background: #ca8a04;
+  color: #fff;
+  text-transform: uppercase;
+}
+
+.todo-table td,
+.todo-table th {
+  padding: 10px;
+  border-bottom: 1px solid #facc15;
+}
+
+/* Footer */
+.footer {
+  background: #7c3e0e;
+  color: #facc15;
+  text-align: center;
+  padding: 16px;
+  margin-top: 20px;
+  box-shadow: inset 0 4px 6px rgba(0,0,0,0.5);
+}
